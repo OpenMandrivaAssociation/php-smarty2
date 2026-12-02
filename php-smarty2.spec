@@ -5,7 +5,7 @@
 Summary:	The compiling PHP template engine
 Name:		php-smarty2
 Version:	2.6.26
-Release:	3
+Release:	4
 License:	LGPL
 Group:		Development/Other
 URL:		https://www.smarty.net/
